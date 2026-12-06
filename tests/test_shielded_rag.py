@@ -8,6 +8,8 @@ import base64
 import sys
 from pathlib import Path
 
+from fastapi import FastAPI
+
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
@@ -144,11 +146,21 @@ def test_mutator_and_benchmark():
 
 
 def test_fastapi_endpoints():
-    # Verify ASGI app routes are registered
-    route_paths = {getattr(r, "path", None) for r in api_index.app.routes}
-    assert {"/", "/api/health", "/api/corpus", "/api/query", "/api/mutate", "/api/benchmark"}.issubset(
-        route_paths
-    )
+    # Vercel @vercel/python requires `app` to be a FastAPI/ASGI instance
+    assert isinstance(api_index.app, FastAPI)
+
+    # Verify /api/* OpenAPI paths and router routes are registered
+    openapi_paths = set(api_index.app.openapi()["paths"].keys())
+    assert {
+        "/api/health",
+        "/api/corpus",
+        "/api/query",
+        "/api/mutate",
+        "/api/benchmark",
+    }.issubset(openapi_paths)
+
+    router_paths = {getattr(r, "path", None) for r in api_index.api_router.routes}
+    assert {"/health", "/corpus", "/query", "/mutate", "/benchmark"}.issubset(router_paths)
 
     r_root = api_index.serve_index()
     assert r_root.status_code == 200

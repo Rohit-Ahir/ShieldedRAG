@@ -755,7 +755,13 @@
     async function loadHealth() {
       try {
         const res = await fetch("/api/health");
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
         const data = await res.json();
+        if (data.status !== "ok") {
+          throw new Error("Unexpected health response");
+        }
         const m = data.classifier_metrics || {};
         document.getElementById("health-pills").innerHTML = `
           <span class="pill"><span class="dot-live"></span> Online</span>
@@ -764,7 +770,7 @@
           <span class="pill">AUC <strong>${m.roc_auc ?? "N/A"}</strong></span>
         `;
       } catch (e) {
-        document.getElementById("health-pills").innerHTML = `<span class="pill">Offline</span>`;
+        document.getElementById("health-pills").innerHTML = `<span class="pill">API Error (${escapeHtml(e?.message || "Offline")})</span>`;
       }
     }
 
