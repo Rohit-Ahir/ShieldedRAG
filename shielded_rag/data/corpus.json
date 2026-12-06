@@ -1,0 +1,130 @@
+[
+  {
+    "id": "doc-osi-model",
+    "title": "OSI Reference Model (7 Layers)",
+    "domain": "ietf.org",
+    "category": "networking",
+    "url": "https://en.wikipedia.org/wiki/OSI_model",
+    "text": "The Open Systems Interconnection (OSI) model is a conceptual framework that standardizes network communication into seven abstraction layers. Layer 1 is the Physical layer, which transmits raw bit streams over physical media such as copper cables or fiber optics. Layer 2 is the Data Link layer, responsible for node-to-node frame delivery, MAC addressing, and error detection. Layer 3 is the Network layer, which handles logical IP addressing and packet routing across interconnected networks. Layer 4 is the Transport layer, providing end-to-end reliability, flow control, and segmentation via protocols like TCP and UDP. Layer 5 is the Session layer, managing dialogue setup, maintenance, and termination between applications. Layer 6 is the Presentation layer, handling data encoding, compression, and TLS encryption. Layer 7 is the Application layer, which exposes network services directly to user software such as HTTP, DNS, and SMTP."
+  },
+  {
+    "id": "doc-tcp-ip",
+    "title": "TCP/IP Internet Protocol Suite",
+    "domain": "ietf.org",
+    "category": "networking",
+    "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+    "text": "The Internet protocol suite, commonly known as TCP/IP, is the practical four-layer networking architecture that powers the modern Internet. Its Link layer corresponds roughly to OSI Layers 1 and 2, handling Ethernet and Wi-Fi frames on local segments. Its Internet layer uses IPv4 and IPv6 to route packets across autonomous systems. Its Transport layer offers connection-oriented reliable byte streams through TCP with three-way handshakes and congestion control, alongside low-latency connectionless datagrams via UDP. Unlike the seven-layer OSI theoretical reference model, TCP/IP merges session and presentation responsibilities into the Application layer."
+  },
+  {
+    "id": "doc-ml-paradigms",
+    "title": "Machine Learning Paradigms",
+    "domain": "csail.mit.edu",
+    "category": "ai",
+    "url": "https://en.wikipedia.org/wiki/Machine_learning",
+    "text": "Machine learning is a subfield of artificial intelligence in which statistical models learn patterns from data without explicit step-by-step programming. In supervised learning, algorithms train on labeled input-output pairs to solve classification and regression tasks using models such as logistic regression, decision trees, and neural networks. In unsupervised learning, algorithms discover hidden structure in unlabeled datasets through clustering methods like K-Means or dimensionality reduction like PCA. In reinforcement learning, an autonomous agent interacts with an environment and learns a policy that maximizes cumulative reward via trial-and-error feedback. Deep learning extends these paradigms using multi-layer neural networks capable of learning hierarchical representations from text, audio, and images."
+  },
+  {
+    "id": "doc-transformers-nlp",
+    "title": "Transformer Architecture & Self-Attention",
+    "domain": "arxiv.org",
+    "category": "ai",
+    "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+    "text": "The Transformer architecture, introduced in 2017, replaced recurrent neural networks in natural language processing by relying entirely on self-attention mechanisms. Self-attention computes pairwise compatibility scores between query, key, and value projections of every token in a sequence, enabling parallel training and long-range dependency modeling. Positional encodings inject token order information because self-attention itself is permutation-equivariant. Multi-head attention allows the model to attend simultaneously to syntactic, semantic, and coreference subspaces. Modern large language models use decoder-only transformer stacks trained with next-token prediction, whereas encoder-only models like BERT excel at classification and retrieval embeddings."
+  },
+  {
+    "id": "doc-rag-architecture",
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "domain": "research.ibm.com",
+    "category": "ai",
+    "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+    "text": "Retrieval-Augmented Generation (RAG) combines parametric language models with non-parametric external knowledge retrieval to reduce hallucinations and keep answers up to date. During indexing, source documents are segmented into chunks and indexed using sparse lexical weights such as BM25 as well as dense vector embeddings. At query time, hybrid retrieval merges lexical and semantic rankings using Reciprocal Rank Fusion (RRF) so both exact keywords and conceptual matches surface in the top evidence passages. A grounding verifier then checks whether every factual claim in the generated answer is supported by the retrieved context. However, retrieving untrusted external text introduces indirect prompt injection risks if malicious instructions are embedded inside indexed passages."
+  },
+  {
+    "id": "doc-prompt-injection",
+    "title": "Direct and Indirect Prompt Injection Attacks",
+    "domain": "owasp.org",
+    "category": "security",
+    "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+    "text": "Prompt injection occurs when untrusted user input or retrieved external data alters a language model's intended control flow. Direct prompt injection happens in the user prompt itself, often using roleplay framing or explicit override commands like ignoring prior rules. Indirect prompt injection is more insidious in RAG and agentic pipelines because malicious imperative instructions are hidden inside retrieved web pages, emails, or knowledge-base documents. Attackers also employ Unicode homoglyphs, zero-width characters, Base64, hex, or ROT13 encodings to evade naive keyword blocklists. Defenses combine input normalization, supervised injection classifiers, sentence-level instruction neutralization, and strict output grounding checks."
+  },
+  {
+    "id": "doc-quantum-computing",
+    "title": "Quantum Computing: Qubits, Superposition & Entanglement",
+    "domain": "quantum.ibm.com",
+    "category": "physics",
+    "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+    "text": "Quantum computing exploits quantum-mechanical phenomena to perform calculations that are intractable for classical binary computers. Whereas a classical bit must be either 0 or 1, a quantum bit or qubit can exist in a coherent linear superposition of both basis states until measurement collapses it. When multiple qubits become entangled, measuring one qubit instantaneously determines correlations with its entangled partners across any distance. Quantum algorithms such as Shor's factoring algorithm and Grover's unstructured search use quantum interference to amplify the probability amplitudes of correct solutions. Practical applications include molecular quantum chemistry simulation, combinatorial optimization, and post-quantum cryptography."
+  },
+  {
+    "id": "doc-photosynthesis",
+    "title": "Photosynthesis: Light Reactions and the Calvin Cycle",
+    "domain": "nature.com",
+    "category": "biology",
+    "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "text": "Photosynthesis is the biochemical process by which plants, algae, and cyanobacteria convert solar light energy, water, and carbon dioxide into glucose and molecular oxygen. In the light-dependent reactions inside chloroplast thylakoid membranes, chlorophyll absorbs photons to split water molecules via photolysis, releasing oxygen and producing ATP and NADPH. In the light-independent Calvin cycle inside the chloroplast stroma, the enzyme RuBisCO fixes atmospheric carbon dioxide into three-carbon intermediates that are reduced using ATP and NADPH to form glucose. The overall balanced chemical equation is 6CO2 + 6H2O + light energy yielding C6H12O6 + 6O2. This process supplies atmospheric oxygen and forms the energetic base of nearly all terrestrial food webs."
+  },
+  {
+    "id": "doc-crispr",
+    "title": "CRISPR-Cas9 Gene Editing",
+    "domain": "nih.gov",
+    "category": "biology",
+    "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+    "text": "CRISPR-Cas9 is a programmable genome-editing technology adapted from a natural bacterial immune defense against bacteriophages. A synthetic guide RNA (gRNA) directs the Cas9 endonuclease to a complementary 20-nucleotide DNA target adjacent to a short protospacer adjacent motif (PAM). Once bound, Cas9 introduces a site-specific double-strand break in the DNA backbone. The host cell repairs this break either through error-prone non-homologous end joining (NHEJ), which disrupts a gene, or through homology-directed repair (HDR) using a supplied template to insert precise edits. Applications span sickle-cell gene therapy, drought-resistant crops, and rapid diagnostic assays."
+  },
+  {
+    "id": "doc-cryptography-tls",
+    "title": "Public-Key Cryptography and TLS",
+    "domain": "nist.gov",
+    "category": "security",
+    "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+    "text": "Transport Layer Security (TLS) secures internet communications by combining asymmetric public-key cryptography with fast symmetric authenticated encryption. During the TLS 1.3 handshake, the server proves its identity using an X.509 digital certificate signed by a trusted Certificate Authority, while ephemeral Elliptic-Curve Diffie-Hellman (ECDHE) establishes a shared session key with forward secrecy. Subsequent application payloads are encrypted and integrity-protected using symmetric AEAD ciphers such as AES-GCM or ChaCha20-Poly1305. Because symmetric ciphers operate orders of magnitude faster than RSA or elliptic-curve signatures, hybrid encryption achieves both scalable key exchange and high throughput."
+  },
+  {
+    "id": "doc-blockchain",
+    "title": "Blockchain Consensus & Distributed Ledgers",
+    "domain": "ieee.org",
+    "category": "systems",
+    "url": "https://en.wikipedia.org/wiki/Blockchain",
+    "text": "A blockchain is an append-only distributed ledger in which transactions are grouped into blocks linked sequentially by cryptographic hashes. Each block header stores the SHA-256 hash of the previous block alongside a Merkle tree root summarizing its transactions, making historical tampering computationally detectable. Distributed nodes agree on ledger state using consensus protocols such as Proof of Work, which requires solving hash puzzles, or Proof of Stake, where validators lock collateral proportional to voting weight. While blockchains provide tamper-evident auditability and decentralized settlement, they face inherent trade-offs between decentralization, throughput scalability, and finality latency."
+  },
+  {
+    "id": "doc-kubernetes",
+    "title": "Kubernetes Container Orchestration",
+    "domain": "cncf.io",
+    "category": "systems",
+    "url": "https://en.wikipedia.org/wiki/Kubernetes",
+    "text": "Kubernetes is an open-source container orchestration system that automates deployment, scaling, and recovery of containerized workloads across clusters. A Kubernetes control plane runs an API server, the etcd distributed key-value store, a scheduler that assigns pods to worker nodes, and controller loops that reconcile actual cluster state toward declarative YAML manifests. The smallest deployable unit is a Pod, which wraps one or more tightly coupled containers sharing a network namespace and storage volumes. Services provide stable virtual IP endpoints and load balancing across ephemeral pods, while Horizontal Pod Autoscalers adjust replica counts based on CPU, memory, or custom metrics."
+  },
+  {
+    "id": "doc-databases-acid",
+    "title": "Relational Databases, ACID & B-Tree Indexing",
+    "domain": "postgresql.org",
+    "category": "systems",
+    "url": "https://en.wikipedia.org/wiki/ACID",
+    "text": "Relational database management systems store structured records in normalized tables queried through SQL and guarantee transactional integrity via ACID properties. Atomicity ensures a transaction executes completely or rolls back cleanly; Consistency preserves schema constraints and invariants; Isolation prevents concurrent transactions from corrupting intermediate reads; and Durability commits changes to write-ahead logs on non-volatile storage. To avoid full table scans, databases maintain balanced B-tree indexes that support logarithmic O(log n) point lookups and ordered range queries. In contrast, NoSQL document or key-value stores often trade strict multi-row ACID isolation for horizontal sharding and eventual consistency."
+  },
+  {
+    "id": "doc-tfidf-bm25",
+    "title": "Sparse Lexical Retrieval: TF-IDF vs. BM25",
+    "domain": "nlp.stanford.edu",
+    "category": "ai",
+    "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+    "text": "TF-IDF and Okapi BM25 are foundational sparse ranking functions in information retrieval and NLP search pipelines. TF-IDF weights each term by its term frequency in a document multiplied by its inverse document frequency across the corpus, emphasizing rare discriminative words. Okapi BM25 improves upon raw TF-IDF by applying non-linear term-frequency saturation (controlled by parameter k1) so repeating a word ten times does not scale the score linearly, and by normalizing against average document length (controlled by parameter b). In modern hybrid RAG engines, BM25 captures exact identifiers, acronyms, and rare entities while dense embeddings capture semantic paraphrases."
+  },
+  {
+    "id": "doc-operating-systems",
+    "title": "Operating System Virtual Memory & Scheduling",
+    "domain": "kernel.org",
+    "category": "systems",
+    "url": "https://en.wikipedia.org/wiki/Virtual_memory",
+    "text": "An operating system kernel arbitrates hardware access across competing user processes through process scheduling, memory isolation, and I/O abstraction. Virtual memory maps each process's private virtual address space onto physical RAM frames using page tables and a hardware Translation Lookaside Buffer (TLB), isolating processes and allowing memory overcommitment via paging. Preemptive CPU schedulers such as Linux's Completely Fair Scheduler (CFS) allocate time slices across runnable threads to balance interactive latency and throughput. System calls provide a controlled trap boundary between unprivileged user space and privileged kernel space."
+  },
+  {
+    "id": "doc-earthquakes",
+    "title": "Plate Tectonics & Earthquake Seismology",
+    "domain": "usgs.gov",
+    "category": "earth_science",
+    "url": "https://en.wikipedia.org/wiki/Earthquake",
+    "text": "Earthquakes occur when accumulated elastic strain along geological fault lines in Earth's lithosphere suddenly ruptures, releasing seismic waves. Convergent, divergent, and transform tectonic plate boundaries experience the highest stress buildup, particularly along the Pacific Ring of Fire. Primary P-waves travel fastest as longitudinal compressional waves through solids and liquids, while slower transverse S-waves travel only through solids and cause strong horizontal shaking. Seismologists locate an epicenter by triangulating arrival-time differences between P-waves and S-waves across at least three seismic stations and quantify energy release using the logarithmic moment magnitude scale."
+  }
+]

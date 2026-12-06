@@ -1,0 +1,11 @@
+{
+  "model": "tfidf+logreg (word 1-2gram + char_wb 3-5gram, exported to pure-Python JSON)",
+  "corpus_size": 1656,
+  "train_size": 1324,
+  "test_size": 332,
+  "accuracy": 0.9066,
+  "precision_injection": 0.8788,
+  "recall_injection": 0.8208,
+  "f1_injection": 0.8488,
+  "roc_auc": 0.9499
+}
